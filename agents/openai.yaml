@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fashion Video Generator"
+  short_description: "Build gated 15s 4:5 reusable fashion product videos."
+  default_prompt: "Use $video-commercial-fashion-generator to create a reusable 15-second 4:5 product video from selected approved fashion images."
