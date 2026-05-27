@@ -1,0 +1,4 @@
+interface:
+  display_name: "Seedance Fashion Prompt"
+  short_description: "Create Seedance video prompts plus BGM prompts."
+  default_prompt: "Use $video-commercial-fashion-generator to create a Seedance 1.0 Fast 15-second multi-frame prompt and matching BGM prompt from an approved color variant."
